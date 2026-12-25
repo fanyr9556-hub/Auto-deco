@@ -1,0 +1,9 @@
+{
+  "geode": "6.1.0",
+  "gd": { "android": "2.2091" },
+  "version": "v1.3.0",
+  "id": "fanyr.plantillas-deco",
+  "name": "Plantillas de Decoracion",
+  "developer": "fanyr",
+  "description": "Decora tu nivel con un boton."
+}
